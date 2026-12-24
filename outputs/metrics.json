@@ -1,0 +1,170 @@
+{
+  "deck": {
+    "cards_kept": 74,
+    "cards_removed_as_duplicates": 12,
+    "removed_by_reason": {
+      "exact": 10,
+      "near": 2
+    },
+    "by_type": {
+      "qa": 21,
+      "concept": 21,
+      "cloze": 32
+    },
+    "by_difficulty": {
+      "easy": 23,
+      "medium": 27,
+      "hard": 24
+    },
+    "top_key_terms": [
+      "water",
+      "fraction",
+      "denominator",
+      "oxygen",
+      "carbon",
+      "carbon dioxide",
+      "dioxide",
+      "light",
+      "numerator",
+      "number"
+    ],
+    "notes_files": [
+      "fractions_basics",
+      "photosynthesis",
+      "photosynthesis_revision",
+      "water_cycle"
+    ]
+  },
+  "simulation_setup": {
+    "synthetic_cards": 400,
+    "days": 90,
+    "new_cards_per_day": 20,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "difficulty_mix_from": "generated deck"
+  },
+  "simulation": [
+    {
+      "scheduler": "SM-2",
+      "n_seeds": 5,
+      "total_reviews": 3770.0,
+      "total_reviews_std": 36.3098,
+      "avg_reviews_per_day": 41.89,
+      "avg_reviews_per_day_std": 0.4035,
+      "peak_reviews_per_day": 101.6,
+      "peak_reviews_per_day_std": 4.2708,
+      "review_success_rate": 0.8105,
+      "review_success_rate_std": 0.002,
+      "mean_retention_last_30d": 0.949,
+      "mean_retention_last_30d_std": 0.001,
+      "final_retention": 0.9466,
+      "final_retention_std": 0.0016,
+      "reviews_per_card": 9.426,
+      "reviews_per_card_std": 0.0905
+    },
+    {
+      "scheduler": "FSRS-lite@0.95",
+      "n_seeds": 5,
+      "total_reviews": 4098.4,
+      "total_reviews_std": 42.898,
+      "avg_reviews_per_day": 45.538,
+      "avg_reviews_per_day_std": 0.4765,
+      "peak_reviews_per_day": 137.8,
+      "peak_reviews_per_day_std": 3.6551,
+      "review_success_rate": 0.8469,
+      "review_success_rate_std": 0.0022,
+      "mean_retention_last_30d": 0.9516,
+      "mean_retention_last_30d_std": 0.0004,
+      "final_retention": 0.9535,
+      "final_retention_std": 0.0006,
+      "reviews_per_card": 10.248,
+      "reviews_per_card_std": 0.107
+    },
+    {
+      "scheduler": "FSRS-lite@0.90",
+      "n_seeds": 5,
+      "total_reviews": 3385.4,
+      "total_reviews_std": 26.1885,
+      "avg_reviews_per_day": 37.618,
+      "avg_reviews_per_day_std": 0.2905,
+      "peak_reviews_per_day": 106.0,
+      "peak_reviews_per_day_std": 2.0,
+      "review_success_rate": 0.784,
+      "review_success_rate_std": 0.004,
+      "mean_retention_last_30d": 0.9259,
+      "mean_retention_last_30d_std": 0.0011,
+      "final_retention": 0.9473,
+      "final_retention_std": 0.0001,
+      "reviews_per_card": 8.466,
+      "reviews_per_card_std": 0.0662
+    },
+    {
+      "scheduler": "FSRS-lite@0.85",
+      "n_seeds": 5,
+      "total_reviews": 3047.4,
+      "total_reviews_std": 44.858,
+      "avg_reviews_per_day": 33.858,
+      "avg_reviews_per_day_std": 0.5002,
+      "peak_reviews_per_day": 93.4,
+      "peak_reviews_per_day_std": 5.4626,
+      "review_success_rate": 0.7215,
+      "review_success_rate_std": 0.0028,
+      "mean_retention_last_30d": 0.902,
+      "mean_retention_last_30d_std": 0.0009,
+      "final_retention": 0.9223,
+      "final_retention_std": 0.0023,
+      "reviews_per_card": 7.618,
+      "reviews_per_card_std": 0.1127
+    },
+    {
+      "scheduler": "FSRS-lite@0.80",
+      "n_seeds": 5,
+      "total_reviews": 2970.2,
+      "total_reviews_std": 55.4343,
+      "avg_reviews_per_day": 33.002,
+      "avg_reviews_per_day_std": 0.616,
+      "peak_reviews_per_day": 87.0,
+      "peak_reviews_per_day_std": 2.2804,
+      "review_success_rate": 0.668,
+      "review_success_rate_std": 0.0072,
+      "mean_retention_last_30d": 0.8823,
+      "mean_retention_last_30d_std": 0.002,
+      "final_retention": 0.9077,
+      "final_retention_std": 0.0027,
+      "reviews_per_card": 7.426,
+      "reviews_per_card_std": 0.1376
+    },
+    {
+      "scheduler": "Fixed-3d",
+      "n_seeds": 5,
+      "total_reviews": 11287.4,
+      "total_reviews_std": 11.8254,
+      "avg_reviews_per_day": 125.414,
+      "avg_reviews_per_day_std": 0.1308,
+      "peak_reviews_per_day": 160.0,
+      "peak_reviews_per_day_std": 4.9396,
+      "review_success_rate": 0.9442,
+      "review_success_rate_std": 0.0015,
+      "mean_retention_last_30d": 0.9977,
+      "mean_retention_last_30d_std": 0.0,
+      "final_retention": 0.9986,
+      "final_retention_std": 0.0001,
+      "reviews_per_card": 28.22,
+      "reviews_per_card_std": 0.029
+    }
+  ],
+  "exports": {
+    "anki_basic": "anki_basic.tsv",
+    "anki_cloze": "anki_cloze.tsv",
+    "csv": "deck.csv"
+  },
+  "charts": [
+    "retention_and_load.png",
+    "retention_vs_load.png"
+  ]
+}

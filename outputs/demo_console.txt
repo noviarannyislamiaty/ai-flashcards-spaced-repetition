@@ -1,0 +1,76 @@
+{
+  "deck": {
+    "cards_kept": 74,
+    "cards_removed_as_duplicates": 12,
+    "removed_by_reason": {
+      "exact": 10,
+      "near": 2
+    },
+    "by_type": {
+      "qa": 21,
+      "concept": 21,
+      "cloze": 32
+    },
+    "by_difficulty": {
+      "easy": 23,
+      "medium": 27,
+      "hard": 24
+    },
+    "top_key_terms": [
+      "water",
+      "fraction",
+      "denominator",
+      "oxygen",
+      "carbon",
+      "carbon dioxide",
+      "dioxide",
+      "light",
+      "numerator",
+      "number"
+    ],
+    "notes_files": [
+      "fractions_basics",
+      "photosynthesis",
+      "photosynthesis_revision",
+      "water_cycle"
+    ]
+  },
+  "simulation": [
+    {
+      "scheduler": "SM-2",
+      "avg_reviews_per_day": 41.89,
+      "mean_retention_last_30d": 0.949,
+      "final_retention": 0.9466
+    },
+    {
+      "scheduler": "FSRS-lite@0.95",
+      "avg_reviews_per_day": 45.538,
+      "mean_retention_last_30d": 0.9516,
+      "final_retention": 0.9535
+    },
+    {
+      "scheduler": "FSRS-lite@0.90",
+      "avg_reviews_per_day": 37.618,
+      "mean_retention_last_30d": 0.9259,
+      "final_retention": 0.9473
+    },
+    {
+      "scheduler": "FSRS-lite@0.85",
+      "avg_reviews_per_day": 33.858,
+      "mean_retention_last_30d": 0.902,
+      "final_retention": 0.9223
+    },
+    {
+      "scheduler": "FSRS-lite@0.80",
+      "avg_reviews_per_day": 33.002,
+      "mean_retention_last_30d": 0.8823,
+      "final_retention": 0.9077
+    },
+    {
+      "scheduler": "Fixed-3d",
+      "avg_reviews_per_day": 125.414,
+      "mean_retention_last_30d": 0.9977,
+      "final_retention": 0.9986
+    }
+  ]
+}

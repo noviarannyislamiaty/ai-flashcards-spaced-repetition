@@ -1,0 +1,35 @@
+#separator:tab
+#html:false
+#tags column:3
+A {{c1::fraction}} is a number that represents a part of a whole.	Fractions basics	fractions_basics difficulty::easy type::cloze
+The {{c1::numerator}} is the top number of a fraction and tells how many equal parts are taken.	Fractions basics	fractions_basics difficulty::easy type::cloze
+The {{c1::denominator}} is the bottom number of a fraction and tells how many equal parts make the whole.	Fractions basics	fractions_basics difficulty::easy type::cloze
+A {{c1::proper fraction}} is a fraction whose numerator is smaller than its denominator, such as 3/4.	Kinds of fractions	fractions_basics kinds_of_fractions difficulty::medium type::cloze
+An {{c1::improper fraction}} is a fraction whose numerator is equal to or larger than its denominator, such as 7/4.	Kinds of fractions	fractions_basics kinds_of_fractions difficulty::hard type::cloze
+A mixed number combines a whole number and a {{c1::proper fraction}}, for example 1 3/4.	Kinds of fractions	fractions_basics kinds_of_fractions difficulty::medium type::cloze
+{{c1::Equivalent fractions}} are fractions that name the same amount, like 1/2 and 2/4.	Kinds of fractions	fractions_basics kinds_of_fractions difficulty::hard type::cloze
+To add fractions with the same {{c1::denominator}}, add the numerators and keep the denominator.	Working with fractions	fractions_basics working_with_fractions difficulty::easy type::cloze
+A {{c1::common denominator}} is a shared multiple of the denominators that lets you add or compare fractions.	Working with fractions	fractions_basics working_with_fractions difficulty::hard type::cloze
+To simplify a fraction, divide the numerator and the {{c1::denominator}} by their greatest common factor.	Working with fractions	fractions_basics working_with_fractions difficulty::easy type::cloze
+A fraction is in simplest form when the numerator and {{c1::denominator}} share no factor other than 1.	Working with fractions	fractions_basics working_with_fractions difficulty::easy type::cloze
+{{c1::Photosynthesis}} is the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.	Photosynthesis	photosynthesis difficulty::easy type::cloze
+It takes place mainly in the leaves, inside small structures called {{c1::chloroplasts}}.	Photosynthesis	photosynthesis difficulty::medium type::cloze
+{{c1::Chlorophyll}} is the green pigment that absorbs red and blue light and reflects green light.	Photosynthesis	photosynthesis difficulty::medium type::cloze
+The {{c1::light-dependent reactions}} happen in the thylakoid membranes and produce ATP and NADPH.	Two stages	photosynthesis two_stages difficulty::hard type::cloze
+The {{c1::Calvin cycle}} is the set of reactions in the stroma that fixes carbon dioxide into sugar.	Two stages	photosynthesis two_stages difficulty::hard type::cloze
+{{c1::Stomata}} are tiny pores on the leaf surface that let carbon dioxide in and oxygen out.	Two stages	photosynthesis two_stages difficulty::easy type::cloze
+Almost every food chain on Earth depends on the glucose made during {{c1::photosynthesis}}.	Why it matters	photosynthesis why_it_matters difficulty::easy type::cloze
+The oxygen released by plants and algae keeps the {{c1::atmosphere breathable}} for animals.	Why it matters	photosynthesis why_it_matters difficulty::hard type::cloze
+A {{c1::limiting factor}} is any condition, such as low light or cold temperature, that slows the rate of photosynthesis.	Why it matters	photosynthesis why_it_matters difficulty::hard type::cloze
+Plants store {{c1::extra glucose}} as starch in their roots, stems and seeds.	Photosynthesis (revision notes)	photosynthesis_revision photosynthesis_revision_notes difficulty::medium type::cloze
+The {{c1::water cycle}} is the continuous movement of water between the oceans, the air and the land.	The water cycle	water_cycle the_water_cycle difficulty::hard type::cloze
+The {{c1::sun}} provides the energy that drives the whole cycle.	The water cycle	water_cycle the_water_cycle difficulty::easy type::cloze
+{{c1::Evaporation}} is the change of liquid water into water vapour when it is heated by the sun.	Main processes	water_cycle main_processes difficulty::medium type::cloze
+{{c1::Transpiration}} is the release of water vapour from the leaves of plants.	Main processes	water_cycle main_processes difficulty::medium type::cloze
+{{c1::Condensation}} is the process in which water vapour cools and turns into tiny droplets that form clouds.	Main processes	water_cycle main_processes difficulty::medium type::cloze
+{{c1::Precipitation}} is any water that falls from clouds to the ground, such as rain, snow, sleet or hail.	Main processes	water_cycle main_processes difficulty::medium type::cloze
+The process by which water soaks into the soil is called {{c1::infiltration}}.	Main processes	water_cycle main_processes difficulty::medium type::cloze
+{{c1::Runoff}} is water that flows over the land surface into streams, rivers and lakes.	Main processes	water_cycle main_processes difficulty::medium type::cloze
+{{c1::Groundwater}} is water stored underground in the cracks and pores of rocks.	Storage	water_cycle storage difficulty::easy type::cloze
+An {{c1::aquifer}} is a layer of rock or sediment that holds groundwater and lets it flow.	Storage	water_cycle storage difficulty::medium type::cloze
+Glaciers and ice caps store about two thirds of the {{c1::fresh water}} on Earth.	Storage	water_cycle storage difficulty::hard type::cloze

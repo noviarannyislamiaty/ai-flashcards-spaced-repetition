@@ -1,0 +1,1170 @@
+[
+  {
+    "card_type": "qa",
+    "front": "What is a fraction?",
+    "back": "A number that represents a part of a whole.",
+    "topic": "Fractions basics",
+    "source_sentence": "A fraction is a number that represents a part of a whole.",
+    "key_term": "fraction",
+    "difficulty": "easy",
+    "difficulty_score": 0.3057,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "efe10ee92a45"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: a number that represents a part of a whole?",
+    "back": "fraction",
+    "topic": "Fractions basics",
+    "source_sentence": "A fraction is a number that represents a part of a whole.",
+    "key_term": "fraction",
+    "difficulty": "easy",
+    "difficulty_score": 0.2182,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "972502fe3489"
+  },
+  {
+    "card_type": "cloze",
+    "front": "A {{c1::fraction}} is a number that represents a part of a whole.",
+    "back": "fraction",
+    "topic": "Fractions basics",
+    "source_sentence": "A fraction is a number that represents a part of a whole.",
+    "key_term": "fraction",
+    "difficulty": "easy",
+    "difficulty_score": 0.3065,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "2ac8cf86d76c"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is the numerator?",
+    "back": "The top number of a fraction and tells how many equal parts are taken.",
+    "topic": "Fractions basics",
+    "source_sentence": "The numerator is the top number of a fraction and tells how many equal parts are taken.",
+    "key_term": "numerator",
+    "difficulty": "medium",
+    "difficulty_score": 0.5027,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "ed5a13e1c6a5"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the top number of a fraction and tells how many equal parts are taken?",
+    "back": "numerator",
+    "topic": "Fractions basics",
+    "source_sentence": "The numerator is the top number of a fraction and tells how many equal parts are taken.",
+    "key_term": "numerator",
+    "difficulty": "easy",
+    "difficulty_score": 0.3277,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "bf48756ec314"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The {{c1::numerator}} is the top number of a fraction and tells how many equal parts are taken.",
+    "back": "numerator",
+    "topic": "Fractions basics",
+    "source_sentence": "The numerator is the top number of a fraction and tells how many equal parts are taken.",
+    "key_term": "numerator",
+    "difficulty": "easy",
+    "difficulty_score": 0.4161,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "5b12821d6415"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is the denominator?",
+    "back": "The bottom number of a fraction and tells how many equal parts make the whole.",
+    "topic": "Fractions basics",
+    "source_sentence": "The denominator is the bottom number of a fraction and tells how many equal parts make the whole.",
+    "key_term": "denominator",
+    "difficulty": "easy",
+    "difficulty_score": 0.4804,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "80d3823e8378"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the bottom number of a fraction and tells how many equal parts make the whole?",
+    "back": "denominator",
+    "topic": "Fractions basics",
+    "source_sentence": "The denominator is the bottom number of a fraction and tells how many equal parts make the whole.",
+    "key_term": "denominator",
+    "difficulty": "easy",
+    "difficulty_score": 0.2879,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "8e3a6c99ef24"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The {{c1::denominator}} is the bottom number of a fraction and tells how many equal parts make the whole.",
+    "back": "denominator",
+    "topic": "Fractions basics",
+    "source_sentence": "The denominator is the bottom number of a fraction and tells how many equal parts make the whole.",
+    "key_term": "denominator",
+    "difficulty": "easy",
+    "difficulty_score": 0.3762,
+    "tags": [
+      "fractions_basics"
+    ],
+    "origin": "offline",
+    "card_id": "f4fcee1655ac"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is a proper fraction?",
+    "back": "A fraction whose numerator is smaller than its denominator, such as 3/4.",
+    "topic": "Kinds of fractions",
+    "source_sentence": "A proper fraction is a fraction whose numerator is smaller than its denominator, such as 3/4.",
+    "key_term": "proper fraction",
+    "difficulty": "hard",
+    "difficulty_score": 0.7013,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "97a5c3c14a74"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: a fraction whose numerator is smaller than its denominator, such as 3/4?",
+    "back": "proper fraction",
+    "topic": "Kinds of fractions",
+    "source_sentence": "A proper fraction is a fraction whose numerator is smaller than its denominator, such as 3/4.",
+    "key_term": "proper fraction",
+    "difficulty": "medium",
+    "difficulty_score": 0.6138,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "0a47c7683c5b"
+  },
+  {
+    "card_type": "cloze",
+    "front": "A {{c1::proper fraction}} is a fraction whose numerator is smaller than its denominator, such as 3/4.",
+    "back": "proper fraction",
+    "topic": "Kinds of fractions",
+    "source_sentence": "A proper fraction is a fraction whose numerator is smaller than its denominator, such as 3/4.",
+    "key_term": "proper fraction",
+    "difficulty": "medium",
+    "difficulty_score": 0.5904,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "afbc82e539cc"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is an improper fraction?",
+    "back": "A fraction whose numerator is equal to or larger than its denominator, such as 7/4.",
+    "topic": "Kinds of fractions",
+    "source_sentence": "An improper fraction is a fraction whose numerator is equal to or larger than its denominator, such as 7/4.",
+    "key_term": "improper fraction",
+    "difficulty": "hard",
+    "difficulty_score": 0.8467,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "9a5566bb8fbf"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: a fraction whose numerator is equal to or larger than its denominator, such as 7/4?",
+    "back": "improper fraction",
+    "topic": "Kinds of fractions",
+    "source_sentence": "An improper fraction is a fraction whose numerator is equal to or larger than its denominator, such as 7/4.",
+    "key_term": "improper fraction",
+    "difficulty": "hard",
+    "difficulty_score": 0.7067,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "3da2bf8cfca0"
+  },
+  {
+    "card_type": "cloze",
+    "front": "An {{c1::improper fraction}} is a fraction whose numerator is equal to or larger than its denominator, such as 7/4.",
+    "back": "improper fraction",
+    "topic": "Kinds of fractions",
+    "source_sentence": "An improper fraction is a fraction whose numerator is equal to or larger than its denominator, such as 7/4.",
+    "key_term": "improper fraction",
+    "difficulty": "hard",
+    "difficulty_score": 0.6833,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "591ccf293f3b"
+  },
+  {
+    "card_type": "cloze",
+    "front": "A mixed number combines a whole number and a {{c1::proper fraction}}, for example 1 3/4.",
+    "back": "proper fraction",
+    "topic": "Kinds of fractions",
+    "source_sentence": "A mixed number combines a whole number and a proper fraction, for example 1 3/4.",
+    "key_term": "proper fraction",
+    "difficulty": "medium",
+    "difficulty_score": 0.5821,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "df4f1e516336"
+  },
+  {
+    "card_type": "qa",
+    "front": "What are equivalent fractions?",
+    "back": "Fractions that name the same amount, like 1/2 and 2/4.",
+    "topic": "Kinds of fractions",
+    "source_sentence": "Equivalent fractions are fractions that name the same amount, like 1/2 and 2/4.",
+    "key_term": "equivalent fractions",
+    "difficulty": "hard",
+    "difficulty_score": 0.735,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "94e270724e16"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: fractions that name the same amount, like 1/2 and 2/4?",
+    "back": "equivalent fractions",
+    "topic": "Kinds of fractions",
+    "source_sentence": "Equivalent fractions are fractions that name the same amount, like 1/2 and 2/4.",
+    "key_term": "equivalent fractions",
+    "difficulty": "hard",
+    "difficulty_score": 0.665,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "be110fd3ca55"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Equivalent fractions}} are fractions that name the same amount, like 1/2 and 2/4.",
+    "back": "Equivalent fractions",
+    "topic": "Kinds of fractions",
+    "source_sentence": "Equivalent fractions are fractions that name the same amount, like 1/2 and 2/4.",
+    "key_term": "equivalent fractions",
+    "difficulty": "hard",
+    "difficulty_score": 0.6417,
+    "tags": [
+      "fractions_basics",
+      "kinds_of_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "e958d768c57b"
+  },
+  {
+    "card_type": "cloze",
+    "front": "To add fractions with the same {{c1::denominator}}, add the numerators and keep the denominator.",
+    "back": "denominator",
+    "topic": "Working with fractions",
+    "source_sentence": "To add fractions with the same denominator, add the numerators and keep the denominator.",
+    "key_term": "denominator",
+    "difficulty": "easy",
+    "difficulty_score": 0.3429,
+    "tags": [
+      "fractions_basics",
+      "working_with_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "e997903ee884"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is a common denominator?",
+    "back": "A shared multiple of the denominators that lets you add or compare fractions.",
+    "topic": "Working with fractions",
+    "source_sentence": "A common denominator is a shared multiple of the denominators that lets you add or compare fractions.",
+    "key_term": "common denominator",
+    "difficulty": "hard",
+    "difficulty_score": 0.6692,
+    "tags": [
+      "fractions_basics",
+      "working_with_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "f5158d511658"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: a shared multiple of the denominators that lets you add or compare fractions?",
+    "back": "common denominator",
+    "topic": "Working with fractions",
+    "source_sentence": "A common denominator is a shared multiple of the denominators that lets you add or compare fractions.",
+    "key_term": "common denominator",
+    "difficulty": "medium",
+    "difficulty_score": 0.5817,
+    "tags": [
+      "fractions_basics",
+      "working_with_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "e8ee91935edc"
+  },
+  {
+    "card_type": "cloze",
+    "front": "A {{c1::common denominator}} is a shared multiple of the denominators that lets you add or compare fractions.",
+    "back": "common denominator",
+    "topic": "Working with fractions",
+    "source_sentence": "A common denominator is a shared multiple of the denominators that lets you add or compare fractions.",
+    "key_term": "common denominator",
+    "difficulty": "hard",
+    "difficulty_score": 0.6583,
+    "tags": [
+      "fractions_basics",
+      "working_with_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "ff32aa1b3481"
+  },
+  {
+    "card_type": "cloze",
+    "front": "To simplify a fraction, divide the numerator and the {{c1::denominator}} by their greatest common factor.",
+    "back": "denominator",
+    "topic": "Working with fractions",
+    "source_sentence": "To simplify a fraction, divide the numerator and the denominator by their greatest common factor.",
+    "key_term": "denominator",
+    "difficulty": "easy",
+    "difficulty_score": 0.3512,
+    "tags": [
+      "fractions_basics",
+      "working_with_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "bb77a0753cb5"
+  },
+  {
+    "card_type": "cloze",
+    "front": "A fraction is in simplest form when the numerator and {{c1::denominator}} share no factor other than 1.",
+    "back": "denominator",
+    "topic": "Working with fractions",
+    "source_sentence": "A fraction is in simplest form when the numerator and denominator share no factor other than 1.",
+    "key_term": "denominator",
+    "difficulty": "easy",
+    "difficulty_score": 0.3679,
+    "tags": [
+      "fractions_basics",
+      "working_with_fractions"
+    ],
+    "origin": "offline",
+    "card_id": "e2d2867b03a2"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is photosynthesis?",
+    "back": "The process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.",
+    "topic": "Photosynthesis",
+    "source_sentence": "Photosynthesis is the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.",
+    "key_term": "photosynthesis",
+    "difficulty": "hard",
+    "difficulty_score": 0.6541,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "f585c81b83f2"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen?",
+    "back": "photosynthesis",
+    "topic": "Photosynthesis",
+    "source_sentence": "Photosynthesis is the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.",
+    "key_term": "photosynthesis",
+    "difficulty": "easy",
+    "difficulty_score": 0.3916,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "c7cb6fdd17c2"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Photosynthesis}} is the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.",
+    "back": "Photosynthesis",
+    "topic": "Photosynthesis",
+    "source_sentence": "Photosynthesis is the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.",
+    "key_term": "photosynthesis",
+    "difficulty": "easy",
+    "difficulty_score": 0.4799,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "7cb18cfabe10"
+  },
+  {
+    "card_type": "cloze",
+    "front": "It takes place mainly in the leaves, inside small structures called {{c1::chloroplasts}}.",
+    "back": "chloroplasts",
+    "topic": "Photosynthesis",
+    "source_sentence": "It takes place mainly in the leaves, inside small structures called chloroplasts.",
+    "key_term": "chloroplasts",
+    "difficulty": "medium",
+    "difficulty_score": 0.5583,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "38aaff37f3f8"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is chlorophyll?",
+    "back": "The green pigment that absorbs red and blue light and reflects green light.",
+    "topic": "Photosynthesis",
+    "source_sentence": "Chlorophyll is the green pigment that absorbs red and blue light and reflects green light.",
+    "key_term": "chlorophyll",
+    "difficulty": "medium",
+    "difficulty_score": 0.5846,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "1caac64bab43"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the green pigment that absorbs red and blue light and reflects green light?",
+    "back": "chlorophyll",
+    "topic": "Photosynthesis",
+    "source_sentence": "Chlorophyll is the green pigment that absorbs red and blue light and reflects green light.",
+    "key_term": "chlorophyll",
+    "difficulty": "easy",
+    "difficulty_score": 0.4271,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "859b2954ab06"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Chlorophyll}} is the green pigment that absorbs red and blue light and reflects green light.",
+    "back": "Chlorophyll",
+    "topic": "Photosynthesis",
+    "source_sentence": "Chlorophyll is the green pigment that absorbs red and blue light and reflects green light.",
+    "key_term": "chlorophyll",
+    "difficulty": "medium",
+    "difficulty_score": 0.5154,
+    "tags": [
+      "photosynthesis"
+    ],
+    "origin": "offline",
+    "card_id": "95bdc063a82f"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The {{c1::light-dependent reactions}} happen in the thylakoid membranes and produce ATP and NADPH.",
+    "back": "light-dependent reactions",
+    "topic": "Two stages",
+    "source_sentence": "The light-dependent reactions happen in the thylakoid membranes and produce ATP and NADPH.",
+    "key_term": "light-dependent reactions",
+    "difficulty": "hard",
+    "difficulty_score": 0.625,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "50d2c97b0c9a"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is the Calvin cycle?",
+    "back": "The set of reactions in the stroma that fixes carbon dioxide into sugar.",
+    "topic": "Two stages",
+    "source_sentence": "The Calvin cycle is the set of reactions in the stroma that fixes carbon dioxide into sugar.",
+    "key_term": "Calvin cycle",
+    "difficulty": "hard",
+    "difficulty_score": 0.6692,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "b2d65d86944e"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the set of reactions in the stroma that fixes carbon dioxide into sugar?",
+    "back": "Calvin cycle",
+    "topic": "Two stages",
+    "source_sentence": "The Calvin cycle is the set of reactions in the stroma that fixes carbon dioxide into sugar.",
+    "key_term": "Calvin cycle",
+    "difficulty": "medium",
+    "difficulty_score": 0.5817,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "a0c446d811d4"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The {{c1::Calvin cycle}} is the set of reactions in the stroma that fixes carbon dioxide into sugar.",
+    "back": "Calvin cycle",
+    "topic": "Two stages",
+    "source_sentence": "The Calvin cycle is the set of reactions in the stroma that fixes carbon dioxide into sugar.",
+    "key_term": "Calvin cycle",
+    "difficulty": "hard",
+    "difficulty_score": 0.6583,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "8ad0e3d30859"
+  },
+  {
+    "card_type": "qa",
+    "front": "What are stomata?",
+    "back": "Tiny pores on the leaf surface that let carbon dioxide in and oxygen out.",
+    "topic": "Two stages",
+    "source_sentence": "Stomata are tiny pores on the leaf surface that let carbon dioxide in and oxygen out.",
+    "key_term": "stomata",
+    "difficulty": "medium",
+    "difficulty_score": 0.5623,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "6bc124b21d49"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: tiny pores on the leaf surface that let carbon dioxide in and oxygen out?",
+    "back": "stomata",
+    "topic": "Two stages",
+    "source_sentence": "Stomata are tiny pores on the leaf surface that let carbon dioxide in and oxygen out.",
+    "key_term": "stomata",
+    "difficulty": "easy",
+    "difficulty_score": 0.3873,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "a7013e8fa5fd"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Stomata}} are tiny pores on the leaf surface that let carbon dioxide in and oxygen out.",
+    "back": "Stomata",
+    "topic": "Two stages",
+    "source_sentence": "Stomata are tiny pores on the leaf surface that let carbon dioxide in and oxygen out.",
+    "key_term": "stomata",
+    "difficulty": "easy",
+    "difficulty_score": 0.4756,
+    "tags": [
+      "photosynthesis",
+      "two_stages"
+    ],
+    "origin": "offline",
+    "card_id": "49cb72d27060"
+  },
+  {
+    "card_type": "cloze",
+    "front": "Almost every food chain on Earth depends on the glucose made during {{c1::photosynthesis}}.",
+    "back": "photosynthesis",
+    "topic": "Why it matters",
+    "source_sentence": "Almost every food chain on Earth depends on the glucose made during photosynthesis.",
+    "key_term": "photosynthesis",
+    "difficulty": "easy",
+    "difficulty_score": 0.4132,
+    "tags": [
+      "photosynthesis",
+      "why_it_matters"
+    ],
+    "origin": "offline",
+    "card_id": "e2503ea6ed5b"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The oxygen released by plants and algae keeps the {{c1::atmosphere breathable}} for animals.",
+    "back": "atmosphere breathable",
+    "topic": "Why it matters",
+    "source_sentence": "The oxygen released by plants and algae keeps the atmosphere breathable for animals.",
+    "key_term": "atmosphere breathable",
+    "difficulty": "hard",
+    "difficulty_score": 0.625,
+    "tags": [
+      "photosynthesis",
+      "why_it_matters"
+    ],
+    "origin": "offline",
+    "card_id": "71a02df93f0c"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is a limiting factor?",
+    "back": "Any condition, such as low light or cold temperature, that slows the rate of photosynthesis.",
+    "topic": "Why it matters",
+    "source_sentence": "A limiting factor is any condition, such as low light or cold temperature, that slows the rate of photosynthesis.",
+    "key_term": "limiting factor",
+    "difficulty": "hard",
+    "difficulty_score": 0.7208,
+    "tags": [
+      "photosynthesis",
+      "why_it_matters"
+    ],
+    "origin": "offline",
+    "card_id": "2239867ede1f"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: any condition, such as low light or cold temperature, that slows the rate of photosynthesis?",
+    "back": "limiting factor",
+    "topic": "Why it matters",
+    "source_sentence": "A limiting factor is any condition, such as low light or cold temperature, that slows the rate of photosynthesis.",
+    "key_term": "limiting factor",
+    "difficulty": "medium",
+    "difficulty_score": 0.5983,
+    "tags": [
+      "photosynthesis",
+      "why_it_matters"
+    ],
+    "origin": "offline",
+    "card_id": "159790bff47f"
+  },
+  {
+    "card_type": "cloze",
+    "front": "A {{c1::limiting factor}} is any condition, such as low light or cold temperature, that slows the rate of photosynthesis.",
+    "back": "limiting factor",
+    "topic": "Why it matters",
+    "source_sentence": "A limiting factor is any condition, such as low light or cold temperature, that slows the rate of photosynthesis.",
+    "key_term": "limiting factor",
+    "difficulty": "hard",
+    "difficulty_score": 0.675,
+    "tags": [
+      "photosynthesis",
+      "why_it_matters"
+    ],
+    "origin": "offline",
+    "card_id": "d707d75641a7"
+  },
+  {
+    "card_type": "cloze",
+    "front": "Plants store {{c1::extra glucose}} as starch in their roots, stems and seeds.",
+    "back": "extra glucose",
+    "topic": "Photosynthesis (revision notes)",
+    "source_sentence": "Plants store extra glucose as starch in their roots, stems and seeds.",
+    "key_term": "extra glucose",
+    "difficulty": "medium",
+    "difficulty_score": 0.6167,
+    "tags": [
+      "photosynthesis_revision",
+      "photosynthesis_revision_notes"
+    ],
+    "origin": "offline",
+    "card_id": "716f82848213"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is the water cycle?",
+    "back": "The continuous movement of water between the oceans, the air and the land.",
+    "topic": "The water cycle",
+    "source_sentence": "The water cycle is the continuous movement of water between the oceans, the air and the land.",
+    "key_term": "water cycle",
+    "difficulty": "hard",
+    "difficulty_score": 0.6692,
+    "tags": [
+      "water_cycle",
+      "the_water_cycle"
+    ],
+    "origin": "offline",
+    "card_id": "5a4f0ce785ab"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the continuous movement of water between the oceans, the air and the land?",
+    "back": "water cycle",
+    "topic": "The water cycle",
+    "source_sentence": "The water cycle is the continuous movement of water between the oceans, the air and the land.",
+    "key_term": "water cycle",
+    "difficulty": "medium",
+    "difficulty_score": 0.5817,
+    "tags": [
+      "water_cycle",
+      "the_water_cycle"
+    ],
+    "origin": "offline",
+    "card_id": "447bb4560f43"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The {{c1::water cycle}} is the continuous movement of water between the oceans, the air and the land.",
+    "back": "water cycle",
+    "topic": "The water cycle",
+    "source_sentence": "The water cycle is the continuous movement of water between the oceans, the air and the land.",
+    "key_term": "water cycle",
+    "difficulty": "hard",
+    "difficulty_score": 0.6583,
+    "tags": [
+      "water_cycle",
+      "the_water_cycle"
+    ],
+    "origin": "offline",
+    "card_id": "50043922d702"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The {{c1::sun}} provides the energy that drives the whole cycle.",
+    "back": "sun",
+    "topic": "The water cycle",
+    "source_sentence": "The sun provides the energy that drives the whole cycle.",
+    "key_term": "sun",
+    "difficulty": "easy",
+    "difficulty_score": 0.4738,
+    "tags": [
+      "water_cycle",
+      "the_water_cycle"
+    ],
+    "origin": "offline",
+    "card_id": "04a8853a4a3c"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is evaporation?",
+    "back": "The change of liquid water into water vapour when it is heated by the sun.",
+    "topic": "Main processes",
+    "source_sentence": "Evaporation is the change of liquid water into water vapour when it is heated by the sun.",
+    "key_term": "evaporation",
+    "difficulty": "hard",
+    "difficulty_score": 0.7042,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "c32eeef2ff6f"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the change of liquid water into water vapour when it is heated by the sun?",
+    "back": "evaporation",
+    "topic": "Main processes",
+    "source_sentence": "Evaporation is the change of liquid water into water vapour when it is heated by the sun.",
+    "key_term": "evaporation",
+    "difficulty": "medium",
+    "difficulty_score": 0.5117,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "d19e80396620"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Evaporation}} is the change of liquid water into water vapour when it is heated by the sun.",
+    "back": "Evaporation",
+    "topic": "Main processes",
+    "source_sentence": "Evaporation is the change of liquid water into water vapour when it is heated by the sun.",
+    "key_term": "evaporation",
+    "difficulty": "medium",
+    "difficulty_score": 0.6,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "c8326e9b8cbe"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is transpiration?",
+    "back": "The release of water vapour from the leaves of plants.",
+    "topic": "Main processes",
+    "source_sentence": "Transpiration is the release of water vapour from the leaves of plants.",
+    "key_term": "transpiration",
+    "difficulty": "medium",
+    "difficulty_score": 0.575,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "ed4f311c14fc"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the release of water vapour from the leaves of plants?",
+    "back": "transpiration",
+    "topic": "Main processes",
+    "source_sentence": "Transpiration is the release of water vapour from the leaves of plants.",
+    "key_term": "transpiration",
+    "difficulty": "easy",
+    "difficulty_score": 0.47,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "14e2a1409c6c"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Transpiration}} is the release of water vapour from the leaves of plants.",
+    "back": "Transpiration",
+    "topic": "Main processes",
+    "source_sentence": "Transpiration is the release of water vapour from the leaves of plants.",
+    "key_term": "transpiration",
+    "difficulty": "medium",
+    "difficulty_score": 0.5583,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "ca4a5fe6ebb7"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is condensation?",
+    "back": "The process in which water vapour cools and turns into tiny droplets that form clouds.",
+    "topic": "Main processes",
+    "source_sentence": "Condensation is the process in which water vapour cools and turns into tiny droplets that form clouds.",
+    "key_term": "condensation",
+    "difficulty": "hard",
+    "difficulty_score": 0.7042,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "cd1bf08ab5bf"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the process in which water vapour cools and turns into tiny droplets that form clouds?",
+    "back": "condensation",
+    "topic": "Main processes",
+    "source_sentence": "Condensation is the process in which water vapour cools and turns into tiny droplets that form clouds.",
+    "key_term": "condensation",
+    "difficulty": "medium",
+    "difficulty_score": 0.5117,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "0facbb192542"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Condensation}} is the process in which water vapour cools and turns into tiny droplets that form clouds.",
+    "back": "Condensation",
+    "topic": "Main processes",
+    "source_sentence": "Condensation is the process in which water vapour cools and turns into tiny droplets that form clouds.",
+    "key_term": "condensation",
+    "difficulty": "medium",
+    "difficulty_score": 0.6,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "d44eef8d0c86"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is precipitation?",
+    "back": "Any water that falls from clouds to the ground, such as rain, snow, sleet or hail.",
+    "topic": "Main processes",
+    "source_sentence": "Precipitation is any water that falls from clouds to the ground, such as rain, snow, sleet or hail.",
+    "key_term": "precipitation",
+    "difficulty": "hard",
+    "difficulty_score": 0.73,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "acf4df944f73"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: any water that falls from clouds to the ground, such as rain, snow, sleet or hail?",
+    "back": "precipitation",
+    "topic": "Main processes",
+    "source_sentence": "Precipitation is any water that falls from clouds to the ground, such as rain, snow, sleet or hail.",
+    "key_term": "precipitation",
+    "difficulty": "medium",
+    "difficulty_score": 0.52,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "b96cb7f97cbb"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Precipitation}} is any water that falls from clouds to the ground, such as rain, snow, sleet or hail.",
+    "back": "Precipitation",
+    "topic": "Main processes",
+    "source_sentence": "Precipitation is any water that falls from clouds to the ground, such as rain, snow, sleet or hail.",
+    "key_term": "precipitation",
+    "difficulty": "medium",
+    "difficulty_score": 0.6083,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "0dc1fc1735fa"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is infiltration?",
+    "back": "The process by which water soaks into the soil.",
+    "topic": "Main processes",
+    "source_sentence": "The process by which water soaks into the soil is called infiltration.",
+    "key_term": "infiltration",
+    "difficulty": "medium",
+    "difficulty_score": 0.5575,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "632e5fc187bb"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: the process by which water soaks into the soil?",
+    "back": "infiltration",
+    "topic": "Main processes",
+    "source_sentence": "The process by which water soaks into the soil is called infiltration.",
+    "key_term": "infiltration",
+    "difficulty": "easy",
+    "difficulty_score": 0.47,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "1fb8db93e5b4"
+  },
+  {
+    "card_type": "cloze",
+    "front": "The process by which water soaks into the soil is called {{c1::infiltration}}.",
+    "back": "infiltration",
+    "topic": "Main processes",
+    "source_sentence": "The process by which water soaks into the soil is called infiltration.",
+    "key_term": "infiltration",
+    "difficulty": "medium",
+    "difficulty_score": 0.5583,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "c5ee66f09a33"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is runoff?",
+    "back": "Water that flows over the land surface into streams, rivers and lakes.",
+    "topic": "Main processes",
+    "source_sentence": "Runoff is water that flows over the land surface into streams, rivers and lakes.",
+    "key_term": "runoff",
+    "difficulty": "hard",
+    "difficulty_score": 0.6267,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "0fa609b6f85f"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: water that flows over the land surface into streams, rivers and lakes?",
+    "back": "runoff",
+    "topic": "Main processes",
+    "source_sentence": "Runoff is water that flows over the land surface into streams, rivers and lakes.",
+    "key_term": "runoff",
+    "difficulty": "easy",
+    "difficulty_score": 0.4867,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "d39e0ea97f40"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Runoff}} is water that flows over the land surface into streams, rivers and lakes.",
+    "back": "Runoff",
+    "topic": "Main processes",
+    "source_sentence": "Runoff is water that flows over the land surface into streams, rivers and lakes.",
+    "key_term": "runoff",
+    "difficulty": "medium",
+    "difficulty_score": 0.575,
+    "tags": [
+      "water_cycle",
+      "main_processes"
+    ],
+    "origin": "offline",
+    "card_id": "97cfd521e838"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is groundwater?",
+    "back": "Water stored underground in the cracks and pores of rocks.",
+    "topic": "Storage",
+    "source_sentence": "Groundwater is water stored underground in the cracks and pores of rocks.",
+    "key_term": "groundwater",
+    "difficulty": "medium",
+    "difficulty_score": 0.5071,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "9cde221b0cda"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: water stored underground in the cracks and pores of rocks?",
+    "back": "groundwater",
+    "topic": "Storage",
+    "source_sentence": "Groundwater is water stored underground in the cracks and pores of rocks.",
+    "key_term": "groundwater",
+    "difficulty": "easy",
+    "difficulty_score": 0.4021,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "fde2a8f4589d"
+  },
+  {
+    "card_type": "cloze",
+    "front": "{{c1::Groundwater}} is water stored underground in the cracks and pores of rocks.",
+    "back": "Groundwater",
+    "topic": "Storage",
+    "source_sentence": "Groundwater is water stored underground in the cracks and pores of rocks.",
+    "key_term": "groundwater",
+    "difficulty": "easy",
+    "difficulty_score": 0.4904,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "613497b4060f"
+  },
+  {
+    "card_type": "qa",
+    "front": "What is an aquifer?",
+    "back": "A layer of rock or sediment that holds groundwater and lets it flow.",
+    "topic": "Storage",
+    "source_sentence": "An aquifer is a layer of rock or sediment that holds groundwater and lets it flow.",
+    "key_term": "aquifer",
+    "difficulty": "hard",
+    "difficulty_score": 0.6608,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "8dbf824e2d8e"
+  },
+  {
+    "card_type": "concept",
+    "front": "Which term matches this description: a layer of rock or sediment that holds groundwater and lets it flow?",
+    "back": "aquifer",
+    "topic": "Storage",
+    "source_sentence": "An aquifer is a layer of rock or sediment that holds groundwater and lets it flow.",
+    "key_term": "aquifer",
+    "difficulty": "medium",
+    "difficulty_score": 0.5033,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "d9e687b4f3b7"
+  },
+  {
+    "card_type": "cloze",
+    "front": "An {{c1::aquifer}} is a layer of rock or sediment that holds groundwater and lets it flow.",
+    "back": "aquifer",
+    "topic": "Storage",
+    "source_sentence": "An aquifer is a layer of rock or sediment that holds groundwater and lets it flow.",
+    "key_term": "aquifer",
+    "difficulty": "medium",
+    "difficulty_score": 0.5917,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "d77078d2894c"
+  },
+  {
+    "card_type": "cloze",
+    "front": "Glaciers and ice caps store about two thirds of the {{c1::fresh water}} on Earth.",
+    "back": "fresh water",
+    "topic": "Storage",
+    "source_sentence": "Glaciers and ice caps store about two thirds of the fresh water on Earth.",
+    "key_term": "fresh water",
+    "difficulty": "hard",
+    "difficulty_score": 0.6333,
+    "tags": [
+      "water_cycle",
+      "storage"
+    ],
+    "origin": "offline",
+    "card_id": "ebbdb788396c"
+  }
+]

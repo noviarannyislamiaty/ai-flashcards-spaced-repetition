@@ -1,0 +1,45 @@
+#separator:tab
+#html:false
+#tags column:3
+What is a fraction?	A number that represents a part of a whole.	fractions_basics difficulty::easy type::qa
+Which term matches this description: a number that represents a part of a whole?	fraction	fractions_basics difficulty::easy type::concept
+What is the numerator?	The top number of a fraction and tells how many equal parts are taken.	fractions_basics difficulty::medium type::qa
+Which term matches this description: the top number of a fraction and tells how many equal parts are taken?	numerator	fractions_basics difficulty::easy type::concept
+What is the denominator?	The bottom number of a fraction and tells how many equal parts make the whole.	fractions_basics difficulty::easy type::qa
+Which term matches this description: the bottom number of a fraction and tells how many equal parts make the whole?	denominator	fractions_basics difficulty::easy type::concept
+What is a proper fraction?	A fraction whose numerator is smaller than its denominator, such as 3/4.	fractions_basics kinds_of_fractions difficulty::hard type::qa
+Which term matches this description: a fraction whose numerator is smaller than its denominator, such as 3/4?	proper fraction	fractions_basics kinds_of_fractions difficulty::medium type::concept
+What is an improper fraction?	A fraction whose numerator is equal to or larger than its denominator, such as 7/4.	fractions_basics kinds_of_fractions difficulty::hard type::qa
+Which term matches this description: a fraction whose numerator is equal to or larger than its denominator, such as 7/4?	improper fraction	fractions_basics kinds_of_fractions difficulty::hard type::concept
+What are equivalent fractions?	Fractions that name the same amount, like 1/2 and 2/4.	fractions_basics kinds_of_fractions difficulty::hard type::qa
+Which term matches this description: fractions that name the same amount, like 1/2 and 2/4?	equivalent fractions	fractions_basics kinds_of_fractions difficulty::hard type::concept
+What is a common denominator?	A shared multiple of the denominators that lets you add or compare fractions.	fractions_basics working_with_fractions difficulty::hard type::qa
+Which term matches this description: a shared multiple of the denominators that lets you add or compare fractions?	common denominator	fractions_basics working_with_fractions difficulty::medium type::concept
+What is photosynthesis?	The process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen.	photosynthesis difficulty::hard type::qa
+Which term matches this description: the process by which green plants use light energy to turn carbon dioxide and water into glucose and oxygen?	photosynthesis	photosynthesis difficulty::easy type::concept
+What is chlorophyll?	The green pigment that absorbs red and blue light and reflects green light.	photosynthesis difficulty::medium type::qa
+Which term matches this description: the green pigment that absorbs red and blue light and reflects green light?	chlorophyll	photosynthesis difficulty::easy type::concept
+What is the Calvin cycle?	The set of reactions in the stroma that fixes carbon dioxide into sugar.	photosynthesis two_stages difficulty::hard type::qa
+Which term matches this description: the set of reactions in the stroma that fixes carbon dioxide into sugar?	Calvin cycle	photosynthesis two_stages difficulty::medium type::concept
+What are stomata?	Tiny pores on the leaf surface that let carbon dioxide in and oxygen out.	photosynthesis two_stages difficulty::medium type::qa
+Which term matches this description: tiny pores on the leaf surface that let carbon dioxide in and oxygen out?	stomata	photosynthesis two_stages difficulty::easy type::concept
+What is a limiting factor?	Any condition, such as low light or cold temperature, that slows the rate of photosynthesis.	photosynthesis why_it_matters difficulty::hard type::qa
+Which term matches this description: any condition, such as low light or cold temperature, that slows the rate of photosynthesis?	limiting factor	photosynthesis why_it_matters difficulty::medium type::concept
+What is the water cycle?	The continuous movement of water between the oceans, the air and the land.	water_cycle the_water_cycle difficulty::hard type::qa
+Which term matches this description: the continuous movement of water between the oceans, the air and the land?	water cycle	water_cycle the_water_cycle difficulty::medium type::concept
+What is evaporation?	The change of liquid water into water vapour when it is heated by the sun.	water_cycle main_processes difficulty::hard type::qa
+Which term matches this description: the change of liquid water into water vapour when it is heated by the sun?	evaporation	water_cycle main_processes difficulty::medium type::concept
+What is transpiration?	The release of water vapour from the leaves of plants.	water_cycle main_processes difficulty::medium type::qa
+Which term matches this description: the release of water vapour from the leaves of plants?	transpiration	water_cycle main_processes difficulty::easy type::concept
+What is condensation?	The process in which water vapour cools and turns into tiny droplets that form clouds.	water_cycle main_processes difficulty::hard type::qa
+Which term matches this description: the process in which water vapour cools and turns into tiny droplets that form clouds?	condensation	water_cycle main_processes difficulty::medium type::concept
+What is precipitation?	Any water that falls from clouds to the ground, such as rain, snow, sleet or hail.	water_cycle main_processes difficulty::hard type::qa
+Which term matches this description: any water that falls from clouds to the ground, such as rain, snow, sleet or hail?	precipitation	water_cycle main_processes difficulty::medium type::concept
+What is infiltration?	The process by which water soaks into the soil.	water_cycle main_processes difficulty::medium type::qa
+Which term matches this description: the process by which water soaks into the soil?	infiltration	water_cycle main_processes difficulty::easy type::concept
+What is runoff?	Water that flows over the land surface into streams, rivers and lakes.	water_cycle main_processes difficulty::hard type::qa
+Which term matches this description: water that flows over the land surface into streams, rivers and lakes?	runoff	water_cycle main_processes difficulty::easy type::concept
+What is groundwater?	Water stored underground in the cracks and pores of rocks.	water_cycle storage difficulty::medium type::qa
+Which term matches this description: water stored underground in the cracks and pores of rocks?	groundwater	water_cycle storage difficulty::easy type::concept
+What is an aquifer?	A layer of rock or sediment that holds groundwater and lets it flow.	water_cycle storage difficulty::hard type::qa
+Which term matches this description: a layer of rock or sediment that holds groundwater and lets it flow?	aquifer	water_cycle storage difficulty::medium type::concept

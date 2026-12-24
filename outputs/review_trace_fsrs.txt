@@ -1,0 +1,6 @@
+day    0.0  rating GOOD  -> next review day    4.0 (interval   4.0)
+day    4.0  rating GOOD  -> next review day   19.0 (interval  15.0)
+day   19.0  rating GOOD  -> next review day   68.0 (interval  49.0)
+day   68.0  rating AGAIN -> next review day   74.0 (interval   6.0)
+day   74.0  rating GOOD  -> next review day   91.0 (interval  17.0)
+day   91.0  rating GOOD  -> next review day  135.0 (interval  44.0)
